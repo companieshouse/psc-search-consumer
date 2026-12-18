@@ -4,3 +4,6 @@ aws_profile = "development-eu-west-2"
 required_cpus = 512
 required_memory = 1024
 service_autoscale_scale_out_cooldown = 600
+
+create_old_kafka_service = true
+company_metrics_consumer_old_kafka_version = "0.2.2"
