@@ -43,3 +43,5 @@ There is a healthcheck endpoint available at ```/psc-search-consumer/healthcheck
 A service that consumes messages from the stream-company-psc topic and sends data to the primary-search-api
 
 
+### Dual Deployment - Kafka 4 Upgrade
+This service is dual deployed as part of the Kafka 4 upgrade.
